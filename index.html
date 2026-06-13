@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dios Te Ama</title>
+
+<meta name="theme-color" content="#ffffff">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div class="background-cross"></div>
+
+<div class="light-orb orb-1"></div>
+<div class="light-orb orb-2"></div>
+<div class="light-orb orb-3"></div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1 id="typing-line"></h1>
+
+<button id="continueBtn" class="gold-btn hidden">
+Continuar
+</button>
+
+</div>
+
+</section>
+
+<!-- CORAZÓN -->
+
+<section id="heart-section" class="section reveal">
+
+<div class="section-header">
+
+<span class="section-tag">
+Tu corazón
+</span>
+
+<h2>
+¿Cómo está tu corazón hoy?
+</h2>
+
+<p>
+Dios ya conoce tu historia.
+No necesitas fingir.
+</p>
+
+</div>
+
+<div class="heart-grid">
+
+<button class="heart-card" data-state="solo">
+Me siento solo
+</button>
+
+<button class="heart-card" data-state="miedo">
+Tengo miedo
+</button>
+
+<button class="heart-card" data-state="cansado">
+Estoy cansado
+</button>
+
+<button class="heart-card" data-state="perdido">
+Me siento perdido
+</button>
+
+<button class="heart-card" data-state="esperanza">
+Busco esperanza
+</button>
+
+</div>
+
+<div id="heart-response" class="heart-response">
+
+<div class="glass-box">
+
+<h3 id="response-title"></h3>
+
+<p id="response-message"></p>
+
+<div class="verse-box">
+<p id="response-verse"></p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MENSAJE -->
+
+<section class="section reveal">
+
+<div class="content-card">
+
+<span class="section-tag">
+Para ti
+</span>
+
+<h2>
+No llegaste aquí por accidente.
+</h2>
+
+<p>
+Dios conoce tus lágrimas.
+</p>
+
+<p>
+Conoce tus preocupaciones.
+</p>
+
+<p>
+Conoce las noches difíciles.
+</p>
+
+<p>
+Conoce los pensamientos que nunca dijiste en voz alta.
+</p>
+
+<p>
+Y aun así sigue amándote.
+</p>
+
+</div>
+
+</section>
+
+<!-- CARTA -->
+
+<section class="section reveal">
+
+<div class="letter-card">
+
+<span class="section-tag">
+Carta
+</span>
+
+<h2>
+Desde el corazón de Dios
+</h2>
+
+<div class="letter-content">
+
+<p>Hijo mío, hija mía:</p>
+
+<p>
+Sé que algunas veces te has sentido cansado.
+</p>
+
+<p>
+Sé que has tenido preguntas.
+</p>
+
+<p>
+Sé que has sentido miedo.
+</p>
+
+<p>
+Pero no te he abandonado.
+</p>
+
+<p>
+He estado contigo incluso en los momentos donde no podías verme.
+</p>
+
+<p>
+Todavía hay esperanza.
+</p>
+
+<p>
+Todavía hay propósito.
+</p>
+
+<p>
+Todavía hay un camino.
+</p>
+
+<p>
+No estás solo.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EVANGELIO -->
+
+<section class="section reveal">
+
+<div class="section-header">
+
+<span class="section-tag">
+El Evangelio
+</span>
+
+<h2>
+La historia del amor de Dios
+</h2>
+
+</div>
+
+<div class="steps-grid">
+
+<div class="step-card">
+<div class="step-number">1</div>
+<h3>Dios te creó con amor</h3>
+<p>Tu vida tiene valor.</p>
+</div>
+
+<div class="step-card">
+<div class="step-number">2</div>
+<h3>Nos alejamos</h3>
+<p>El pecado nos separó.</p>
+</div>
+
+<div class="step-card">
+<div class="step-number">3</div>
+<h3>Jesús vino</h3>
+<p>Dios vino a buscarnos.</p>
+</div>
+
+<div class="step-card">
+<div class="step-number">4</div>
+<h3>Murió y resucitó</h3>
+<p>Venció la muerte.</p>
+</div>
+
+<div class="step-card">
+<div class="step-number">5</div>
+<h3>Hoy puedes acercarte</h3>
+<p>Su amor sigue disponible.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- VERSÍCULO -->
+
+<section class="section reveal">
+
+<div class="verse-day">
+
+<span class="section-tag">
+Versículo del día
+</span>
+
+<h2 id="dailyVerse"></h2>
+
+<button id="newVerse" class="gold-btn">
+Mostrar otro
+</button>
+
+</div>
+
+</section>
+
+<!-- NUEVA SECCIÓN -->
+
+<section class="section reveal">
+
+<div class="section-header">
+
+<span class="section-tag">
+Primeros pasos
+</span>
+
+<h2>
+Comenzando tu camino con Dios
+</h2>
+
+<p>
+Pequeños pasos pueden cambiar una vida.
+</p>
+
+</div>
+
+<div class="steps-grid">
+
+<div class="step-card">
+<h3>Lee la Biblia</h3>
+<p>Empieza por Juan, Marcos, Lucas y Mateo.</p>
+</div>
+
+<div class="step-card">
+<h3>Habla con Dios</h3>
+<p>Aunque sean dos minutos al día.</p>
+</div>
+
+<div class="step-card">
+<h3>Busca una iglesia sana</h3>
+<p>Donde enseñen la Biblia y hablen de Jesús.</p>
+</div>
+
+<div class="step-card">
+<h3>Usa una app bíblica</h3>
+<p>YouVersion es excelente para comenzar.</p>
+</div>
+
+<div class="step-card">
+<h3>No busques perfección</h3>
+<p>Crecer con Dios es un proceso.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ESPERANZA -->
+
+<section class="section reveal">
+
+<div class="hope-card">
+
+<h2>
+Si nadie te lo ha dicho hoy...
+</h2>
+
+<p>
+Tu vida tiene valor.
+</p>
+
+<p>
+Todavía hay esperanza.
+</p>
+
+<p>
+Todavía hay propósito.
+</p>
+
+<p>
+Dios no se olvidó de ti.
+</p>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final-section">
+
+<div class="final-glow"></div>
+
+<h2>
+Dios te ama.
+</h2>
+
+<p>Más de lo que imaginas.</p>
+<p>Más de lo que puedes comprender.</p>
+<p>Más de lo que crees posible.</p>
+
+<div class="final-buttons">
+
+<button id="approachBtn" class="gold-btn">
+Quiero hablar con Dios
+</button>
+
+<button id="shareBtn" class="outline-btn">
+Compartir este mensaje
+</button>
+
+</div>
+
+</section>
+
+<!-- MODAL ORACIÓN -->
+
+<div id="prayerModal" class="modal">
+
+<div class="modal-content">
+
+<button id="closeModal" class="close-btn">
+×
+</button>
+
+<h2>
+¿Cómo hablo con Dios?
+</h2>
+
+<p>
+No necesitas palabras perfectas.
+</p>
+
+<p>
+Habla con Dios con sinceridad.
+</p>
+
+<p>
+Agradece.
+</p>
+
+<p>
+Habla de tus luchas.
+</p>
+
+<p>
+Pide ayuda.
+</p>
+
+<p>
+Confía en su tiempo.
+</p>
+
+<hr>
+
+<h3>
+Oración guía
+</h3>
+
+<p>
+Dios,
+</p>
+
+<p>
+Gracias por amarme.
+</p>
+
+<p>
+Hoy me acerco a Ti tal como soy.
+</p>
+
+<p>
+Ayúdame a conocerte más.
+</p>
+
+<p>
+Guía mis pasos.
+</p>
+
+<p>
+Gracias porque me escuchas.
+</p>
+
+<p>
+En el nombre de Jesús.
+Amén.
+</p>
+
+<div class="modal-footer">
+
+<button id="closePrayer" class="gold-btn">
+Volver
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
